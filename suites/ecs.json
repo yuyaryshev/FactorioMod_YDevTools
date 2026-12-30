@@ -1,0 +1,12 @@
+{
+  "mod": "easy-cybersun",
+  "cases": {
+    "quality": {
+      "enable":["quality"],
+      "versions":{"cybersyn":"2.2.2","flib":"0.17.2"},
+      "benchmark":{"mod":"tests/ecs-test","ticks":5300,"marker":"PASS partial"},
+      "expect":{"virtual-signal/ecs-round/name":"ecs-round",
+                "settings/bool-setting/ecs-round/setting_type":"runtime-global"}
+    }
+  }
+}

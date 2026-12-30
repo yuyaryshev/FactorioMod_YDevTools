@@ -1,0 +1,64 @@
+{
+  "mod": "lordodin_k2_se_tweaks",
+  "exclude": [
+    "data-final-fixes - Copy.lua",
+    "data-final-fixes_old.lua",
+    "ydatafuncs_old.lua",
+    "dumped-data.lua"
+  ],
+  "cases": {
+    "base": {
+      "expect": {
+        "recipe/lo-coal-from-wood/ingredients/0/amount": 5,
+        "recipe/lo-coal-from-wood/results/0/name": "coal"
+      }
+    },
+    "off": {
+      "startup": {
+        "lod-k2se-coal-from-wood": false
+      },
+      "absent": [
+        "recipe/lo-coal-from-wood"
+      ]
+    },
+    "k2se": {
+      "enable": [
+        "sek2-classic"
+      ],
+      "versions": {
+        "ChangeInserterDropLane": "1.2.0",
+        "Krastorio2": "2.0.19",
+        "Krastorio2Assets": "2.0.5",
+        "Krastorio2MenuSimulations": "2.0.2",
+        "aai-containers": "0.3.2",
+        "aai-industry": "0.6.16",
+        "aai-signal-transmission": "0.5.3",
+        "alien-biomes": "0.7.4",
+        "alien-biomes-graphics": "0.7.1",
+        "flib": "0.16.5",
+        "informatron": "0.4.0",
+        "jetpack": "0.4.17",
+        "robot_attrition": "0.6.5",
+        "se-legacy-cargo-landing-pad": "1.0.3",
+        "sek2-classic": "0.0.12",
+        "shield-projector": "0.2.2",
+        "space-exploration": "0.7.52",
+        "space-exploration-graphics": "0.7.5",
+        "space-exploration-graphics-2": "0.7.2",
+        "space-exploration-graphics-3": "0.7.2",
+        "space-exploration-graphics-4": "0.7.2",
+        "space-exploration-graphics-5": "0.7.3",
+        "space-exploration-menu-simulations": "0.7.4",
+        "space-exploration-postprocess": "0.7.5"
+      },
+      "expect": {
+        "recipe/lo-coal-from-wood/category": "smelting"
+      },
+      "absentIngredients": {
+        "kr-coke": [
+          "wood"
+        ]
+      }
+    }
+  }
+}

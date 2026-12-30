@@ -1,0 +1,10 @@
+{
+  "mod": "tasks-tree",
+  "tests": ["tests/tree.lua", "tests/editing.lua", "tests/suggestions.lua"],
+  "cases": {
+    "base": {"expect":{"shortcut/tasks-tree-toggle/action":"lua"}},
+    "rows": {"enable":["space-age","quality"], "startup":{"tasks-tree-default-lock":"rows"},
+             "expect":{"shortcut/tasks-tree-toggle/toggleable":true, "planet/gleba/name":"gleba",
+                       "settings/string-setting/tasks-tree-default-lock/default_value":"rows"}}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mod": "ultimate-combinator",
+  "overlay": "art/ultimate-combinator",
+  "tests": ["tests/replay.lua"],
+  "fixtures": {"golden":"tests/uc-golden.lua", "gamePacket":"tests/uc-game.txt"},
+  "cases": {
+    "core": {
+      "expect": {"recipe/ultimate-combinator/results/0/name":"ultimate-combinator",
+                 "item/uc-port/place_result":"uc-port",
+                 "settings/string-setting/uc-mcp-mode/default_value":"off"},
+      "uc_info": true
+    }
+  }
+}
